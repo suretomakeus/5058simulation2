@@ -1,5 +1,5 @@
 conda activate air5058_simulation2
-python train.py --policy baseline --envs 8 --steps 300 --seed 0 --out runs/baseline.pt
+python train.py --policy baseline --envs 4 --steps 120 --visible-warmup 15 --seed 0 --out runs/baseline.pt
 python validate.py --policy baseline --weights runs/baseline.pt --episodes 1 --speed 1 --exit-when-done
-python train.py --policy my_policy --envs 8 --steps 300 --seed 0 --out runs/policy.pt --window --show 8
+python train.py --policy my_policy --envs 4 --steps 120 --visible-warmup 15 --seed 0 --out runs/policy.pt --window --show 4
 python validate.py --policy my_policy --weights runs/policy.pt --episodes 1 --speed 1 --exit-when-done
