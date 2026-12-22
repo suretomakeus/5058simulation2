@@ -1,0 +1,27 @@
+<mujoco model="AIR5058 hidden cube">
+  <compiler angle="radian" autolimits="true"/>
+  <option solver="Newton" integrator="implicitfast" cone="elliptic" impratio="10" noslip_iterations="10"/>
+  <visual>
+    <global offwidth="320" offheight="240"/>
+    <headlight ambient=".24 .24 .24" diffuse=".40 .40 .40" specular=".06 .06 .06"/>
+    <quality shadowsize="2048" offsamples="0"/>
+  </visual>
+  <asset>
+    <texture name="bench" type="2d" file="bench.png"/>
+    <material name="bench" texture="bench" texrepeat="3 2" specular=".19" shininess=".22"/>
+    <texture name="grid" type="2d" builtin="checker" rgb1=".25 .29 .31" rgb2=".27 .31 .33" width="256" height="256"/>
+    <material name="floor" texture="grid" texrepeat="2 2" texuniform="true"/>
+    <texture name="sky" type="skybox" builtin="gradient" rgb1=".65 .71 .75" rgb2=".30 .37 .41" height="512" width="128"/>
+  </asset>
+  <worldbody>
+    <light pos=".1 -.7 1.7" dir=".25 .4 -1" directional="true" diffuse=".44 .43 .41" specular=".08 .08 .08"/>
+    <light pos=".4 .8 1.4" dir="0 -.3 -1" diffuse=".34 .36 .37" castshadow="false" specular="0 0 0"/>
+    <geom name="floor" type="plane" size="0 0 .1" pos="0 0 -.795" material="floor" contype="0" conaffinity="0"/>
+    <geom name="table" type="box" pos=".44 0 -.027" size=".56 .62 .027" material="bench"/>
+    <geom type="box" pos="-.04 -.54 -.423" size=".026 .026 .371" rgba=".30 .35 .37 1" contype="0" conaffinity="0"/>
+    <geom type="box" pos="-.04 .54 -.423" size=".026 .026 .371" rgba=".30 .35 .37 1" contype="0" conaffinity="0"/>
+    <geom type="box" pos=".92 -.54 -.423" size=".026 .026 .371" rgba=".30 .35 .37 1" contype="0" conaffinity="0"/>
+    <geom type="box" pos=".92 .54 -.423" size=".026 .026 .371" rgba=".30 .35 .37 1" contype="0" conaffinity="0"/>
+    <geom type="cylinder" pos="0 0 .004" size=".095 .004" rgba=".24 .28 .30 1" contype="0" conaffinity="0"/>
+  </worldbody>
+</mujoco>

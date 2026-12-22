@@ -1,0 +1,15 @@
+name: air5058_simulation2
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      # Some mirrors lack recent MuJoCo releases, so the official PyPI is searched as well.
+      - --extra-index-url https://pypi.org/simple
+      - --extra-index-url https://download.pytorch.org/whl/cpu
+      - torch==2.8.0+cpu
+      - mujoco==3.17.0
+      - numpy==2.3.5
+      - msvc-runtime==14.44.35112

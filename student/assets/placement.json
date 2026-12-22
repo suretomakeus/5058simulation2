@@ -1,0 +1,29 @@
+{
+  "description": "Places for green cubes, in metres in the base frame (origin on the table below the centre of the robot base). The k-th cube set down goes to the place with id k. Fill the two inner rows first, then the two outer rows. Each row runs left to right. The negative-Y rows leave a gap for the red tray.",
+  "green_slots": [
+    {"id": 1, "x": 0.23, "y": 0.25},
+    {"id": 2, "x": 0.30, "y": 0.25},
+    {"id": 3, "x": 0.37, "y": 0.25},
+    {"id": 4, "x": 0.44, "y": 0.25},
+    {"id": 5, "x": 0.51, "y": 0.25},
+    {"id": 6, "x": 0.58, "y": 0.25},
+    {"id": 7, "x": 0.15, "y": -0.29},
+    {"id": 8, "x": 0.22, "y": -0.29},
+    {"id": 9, "x": 0.29, "y": -0.29},
+    {"id": 10, "x": 0.36, "y": -0.29},
+    {"id": 11, "x": 0.43, "y": -0.29},
+    {"id": 12, "x": 0.68, "y": -0.29},
+    {"id": 13, "x": 0.23, "y": 0.32},
+    {"id": 14, "x": 0.30, "y": 0.32},
+    {"id": 15, "x": 0.37, "y": 0.32},
+    {"id": 16, "x": 0.44, "y": 0.32},
+    {"id": 17, "x": 0.51, "y": 0.32},
+    {"id": 18, "x": 0.58, "y": 0.32},
+    {"id": 19, "x": 0.15, "y": -0.36},
+    {"id": 20, "x": 0.22, "y": -0.36},
+    {"id": 21, "x": 0.29, "y": -0.36},
+    {"id": 22, "x": 0.36, "y": -0.36},
+    {"id": 23, "x": 0.43, "y": -0.36},
+    {"id": 24, "x": 0.68, "y": -0.36}
+  ]
+}
