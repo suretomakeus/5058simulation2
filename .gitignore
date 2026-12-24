@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+student/runs/smoke.pt
+.DS_Store
